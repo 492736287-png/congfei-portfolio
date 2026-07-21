@@ -1,0 +1,9 @@
+# Query: file:///Users/fei/Desktop/portfolio/images/test.png
+# ContextLines: 1
+
+1 个结果 - 1 个文件
+
+portfolio/index.html:
+  39                      <div class="work-image">
+  40:                         <img src="file:///Users/fei/Desktop/portfolio/images/test.png" alt="Project 1">
+  41                      </div>
